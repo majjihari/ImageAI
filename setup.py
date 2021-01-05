@@ -1,5 +1,10 @@
 from setuptools import setup,find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 setup(name="imageai",
       version='2.1.6',
       description='A python library built to empower developers to build applications and systems  with self-contained Computer Vision capabilities',
